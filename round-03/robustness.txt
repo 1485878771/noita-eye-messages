@@ -1,0 +1,10 @@
+none missing 0 excluded 83 inconclusive [] nodes 95601
+E1 missing 0 excluded 83 inconclusive [] nodes 184106
+E2 missing 0 excluded 83 inconclusive [] nodes 259203
+E3 missing 0 excluded 83 inconclusive [] nodes 350848
+E4 missing 0 excluded 83 inconclusive [] nodes 301038
+E5 missing 0 excluded 83 inconclusive [] nodes 208882
+W1 missing 0 excluded 83 inconclusive [] nodes 191547
+W2 missing 0 excluded 83 inconclusive [] nodes 290545
+W3 missing 0 excluded 83 inconclusive [] nodes 473131
+W4 missing 0 excluded 83 inconclusive [] nodes 361655

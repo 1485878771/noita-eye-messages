@@ -1,0 +1,47 @@
+('E5', 'W2') exception 7 eligible 7
+47 17 True
+58 21 True
+69 25 True
+11 4 True
+22 8 True
+33 12 True
+66 24 True
+55 20 True
+44 16 True
+74 27 True
+63 23 True
+52 19 True
+41 15 True
+71 26 True
+30 11 True
+60 22 True
+49 18 True
+68 25 True
+19 7 True
+38 14 True
+76 28 True
+DP ('E5', 'W2') (31, [1, 2, 80])
+('E5', 'W4') exception 1 eligible 1
+47 17 True
+58 21 True
+69 25 True
+80 29 True
+11 4 True
+33 12 True
+55 20 True
+77 28 True
+22 8 True
+66 24 True
+44 16 True
+74 27 True
+63 23 True
+52 19 True
+41 15 True
+82 30 True
+DP ('E5', 'W4') (31, [1, 1, 2, 8, 71])
+('W2', 'W4') exception 3 eligible 3
+47 17 True
+58 21 True
+69 25 True
+80 29 True
+DP ('W2', 'W4') (31, [1, 5, 11, 11, 11, 11, 11, 11, 11])
