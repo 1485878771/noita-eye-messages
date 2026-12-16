@@ -1,0 +1,23 @@
+Round 11 unresolved 869/869 excluded
+One trigger: 91,640 cases, 4 feasible at 48, 0 at 49
+V 25 26 maximal continuation east-2,west-2,west-3,east-4,west-4,east-5
+V 25 61 maximal continuation west-2,east-4,west-4,east-5
+V 25 65 maximal continuation east-2,west-3,east-4,west-4,east-5
+V 25 71 maximal continuation west-2,west-3,east-4,west-4,east-5
+Feasible subsets 144 of 2048
+Two triggers: 1,282,960 cases, 0 feasible at 49
+Four earlier tables: 212 single additions failed, 3 successful pairs out of 5512
+New 30-slot witness 71 V 25 30 trigger 58 uses 8
+New 30-slot witness 37 V 28 43 trigger 58 uses 6
+49 east-1 [71] [71] [71] [71]
+49 west-1 [71] [71] [71] [71]
+49 east-2 [48, 62] [48] [48, 62] [48]
+49 west-2 [3, 63, 80] [23] [37, 63] [13, 43, 45, 63]
+49 east-3 [3, 79] [3] [3] [3]
+49 west-3 [23] [1, 37] [23] [1, 13, 23, 28, 35, 45, 52, 64, 70]
+49 east-4 [67] [67] [67] [67]
+49 west-4 [9] [9, 34, 36, 41, 50, 51] [9] [1, 9, 19, 34, 36, 41, 42, 50, 51, 52, 63, 64]
+49 east-5 [67] [67] [67] [67]
+pairs 1282960 excluded, largest tree 344973
+rest 4689440 excluded, largest tree 1477
+29-slot one-replacement sets 1537 joint action-table configurations 140850680

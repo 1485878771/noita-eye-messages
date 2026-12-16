@@ -1,0 +1,10 @@
+possible single letter classes incl. empty {0: 1, 1: 83, 2: 956, 3: 2765, 4: 2759, 5: 1120, 6: 175, 7: 7}
+total, capacity, lower bound 724 30 25
+distinct directed pairs 843
+size, alphabet, top 14 destinations and successor capacity 83 18 2 27
+size, alphabet, top 14 destinations and successor capacity 83 18 2 29
+size, alphabet, top 14 destinations and successor capacity 83 20 4 43
+size, alphabet, top 14 destinations and successor capacity 83 20 4 43
+largest subset with <=27, <=29 successors: 7, 8
+PASS
+25-class transition witness PASS 843

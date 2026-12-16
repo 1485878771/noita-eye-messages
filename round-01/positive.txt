@@ -1,0 +1,1 @@
+Both solvers accepted 400 synthetic cases: 200 blind q=30 and 200 guided q=32 step 41. Exact assignments checked for all.

@@ -1,0 +1,1 @@
+joint 24 37 unsat

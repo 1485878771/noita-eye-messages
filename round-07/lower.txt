@@ -1,0 +1,2 @@
+window 25..49 budget 6 visited 396143 feasible 0
+window 21..42 budget 8 visited 34523 feasible 0

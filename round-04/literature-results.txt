@@ -1,0 +1,27 @@
+h 0
+original (8, 30, 9, 7, 0, [])
+lower (8, 33, 12, 10, 2, [('thou art whatever i may ', 'the things that are '), ('thou art whatever i may ', 'ther and the good,” ')])
+nospace (0, 8, 1, 1, 0, [])
+letters (1, 4, 0, 0, 0, [])
+control (1, 2, 1, 1, 1)
+h 1
+original (10, 49, 20, 16, 14, [('hou art whatever I may ', 'he things that are '), ('hou art whatever I may ', 'her and the Good,” ')])
+lower (10, 56, 25, 21, 19, [('o thrice-greatest one, ', 'ough the things he '), ('hou art whatever i may ', 'he things that are ')])
+nospace (0, 10, 1, 1, 0, [])
+letters (1, 9, 2, 2, 0, [])
+control (1, 2, 1, 1, 1)
+h 2
+original (16, 75, 40, 39, 482, [(' the things that are, ', 'he things that are'), (' the things that are, ', 'as though it were ')])
+lower (16, 83, 45, 45, 561, [(' the things that are, ', 'he things that are'), (' the things that are, ', 'as though it were ')])
+nospace (0, 14, 3, 1, 0, [])
+letters (1, 20, 5, 4, 4, [('ethallandpermeatethall', 'ofthethingsthatare'), ('ethallandpermeatethall', 'hebeautifulandgood')])
+control (1, 2, 1, 1, 1)
+9 50 31 10000 0 103 [127. 153. 183.]
+9 50 31 10000 0 103 [127. 152. 182.]
+9 50 31 10000 0 99 [118. 142. 170.]
+9 50 31 10000 0 92 [114. 139. 168.]
+7 50 21 10000 0 63 [ 76.  97. 121.]
+7 50 21 10000 0 60 [ 76.  97. 120.]
+7 50 21 10000 0 52 [ 71.  90. 113.]
+7 50 21 10000 0 55 [ 69.  88. 111.]
+Mead offsets [42327, 42355, 42383]

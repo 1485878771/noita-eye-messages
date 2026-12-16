@@ -1,0 +1,8 @@
+consecutive return distances 469 missing in 1..83 [1, 37, 69, 74]
+L 37 inside 35 outside 10 total >= 45
+L 69 inside 66 outside 3 total >= 69
+L 74 inside 70 outside 2 total >= 72
+roundtrip 1027/1027, distinct slots 81 unused [0, 73]
+east-1 west-1 different outputs [25, 26, 27, 28, 33, 34, 35, 36] different inputs [25, 26, 27, 28, 33, 34, 35]
+east-4 east-5 different outputs [21, 22, 23, 24, 28, 32, 33, 34, 36, 37, 41] different inputs [21, 22, 23, 28, 32, 33, 34, 36, 37]
+L 1: all 82 token cycles exclude local density <= 39/82, requires >= 40

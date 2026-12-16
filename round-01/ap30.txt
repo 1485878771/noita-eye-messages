@@ -1,0 +1,1 @@
+q=30 span=244754 unknown=0 impossible=37695 feasible_relaxation=0 nodes=5151123

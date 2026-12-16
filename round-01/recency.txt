@@ -1,0 +1,8 @@
+repeat observations 469 unique constraints 454
+end depths [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 53, 54, 55, 59, 60, 61, 63, 66]
+repeat-supported E1 incompatible triples [(3, 42, 70), (31, 44, 72)] band (3, 3, [70, 72])
+repeat-supported W1 incompatible triples [(3, 42, 72)] band (2, 3, [72])
+repeat-supported E2 incompatible triples [(22, 46, 81), (36, 49, 84)] band (3, 22, [81, 84])
+E1 W1 pattern conflicts [(27, 33)]
+E4 E5 pattern conflicts []
+PASS 1000 band checks and 1000 independent direct-deck simulations

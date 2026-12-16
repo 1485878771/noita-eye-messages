@@ -1,0 +1,5 @@
+prefix 47 mismatch threshold 0 passes necessary test 1 visited 830
+prefix 47 mismatch threshold 4 passes necessary test 0 visited 34785
+prefix 48 original 0
+one replacement 1537 excluded
+48 two replacements 559468 supersetCuts 556739 successes 0 unresolved 0 nodes 154143

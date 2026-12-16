@@ -1,0 +1,39 @@
+('E1', 'E2', 'W1') 24 [80, 69, 29]
+('E4', 'E5', 'W4') 20 [77, 33, 60]
+minimum common header length to bypass branching test
+mode 0 lengths [623, 200, 226, 61, 155, 45, 55, 103, 52, 91, 162, 173] vocabulary 24
+20 max multiplicity 2 max continuations 2
+3+ count 0
+24 max multiplicity 2 max continuations 2
+3+ count 0
+longest triple, forward / reverse / both 13 16 16
+header needed for 20 : 7
+header needed for 24 : 11
+G9 positions with length 568
+G9 and repeated 24+1 at any start 1
+mode 1 lengths [800, 254, 285, 76, 194, 58, 69, 128, 62, 114, 208, 220] vocabulary 25
+20 max multiplicity 3 max continuations 2
+3+ count 0
+24 max multiplicity 2 max continuations 2
+3+ count 0
+longest triple, forward / reverse / both 18 21 21
+header needed for 20 : 2
+header needed for 24 : 6
+G9 positions with length 478
+G9 and repeated 24+1 at any start 1
+mode 2 lengths [832, 265, 297, 80, 198, 61, 72, 135, 63, 118, 217, 228] vocabulary 30
+20 max multiplicity 3 max continuations 2
+3+ count 0
+24 max multiplicity 2 max continuations 2
+3+ count 0
+longest triple, forward / reverse / both 16 20 20
+header needed for 20 : 4
+header needed for 24 : 8
+G9 positions with length 469
+G9 and repeated 24+1 at any start 1
+max subset 0 forward 4 sets ['E1/E3/E4/W2', 'E2/E3/E4/W2', 'E1/E3/E5/W2', 'E2/E3/E5/W2', 'E3/E4/W1/W2', 'E3/E5/W1/W2']
+max subset 0 bidirectional 5 sets ['E1/E2/E3/E4/W2', 'E1/E2/E3/E5/W2', 'E1/E3/E4/E5/W2', 'E2/E3/E4/E5/W2', 'E1/E3/E4/W1/W2', 'E2/E3/E4/W1/W2']
+max subset 1 forward 5 sets ['E1/E3/E4/W2/W3', 'E2/E3/E4/W2/W3', 'E1/E3/E5/W2/W3', 'E2/E3/E5/W2/W3', 'E3/E4/W1/W2/W3', 'E3/E5/W1/W2/W3']
+max subset 1 bidirectional 5 sets ['E1/E2/E3/W2/W3', 'E1/E2/E4/W2/W3', 'E1/E3/E4/W2/W3', 'E2/E3/E4/W2/W3', 'E1/E2/E5/W2/W3', 'E1/E3/E5/W2/W3']
+max subset 2 forward 5 sets ['E1/E3/E4/W2/W3', 'E2/E3/E4/W2/W3', 'E1/E3/E5/W2/W3', 'E2/E3/E5/W2/W3', 'E1/E4/E5/W2/W3', 'E2/E4/E5/W2/W3']
+max subset 2 bidirectional 6 sets ['E1/E2/E3/E4/W2/W3', 'E1/E2/E3/E5/W2/W3', 'E1/E3/E4/W1/W2/W3', 'E2/E3/E4/W1/W2/W3', 'E1/E3/E5/W1/W2/W3', 'E2/E3/E5/W1/W2/W3']

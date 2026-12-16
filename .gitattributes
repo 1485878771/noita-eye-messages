@@ -2,3 +2,11 @@
 round-03/remaining.bin binary
 round-03/raw.csv -text
 round-03/second.json -text
+
+# Archived witnesses and traces are byte-sensitive on every platform.
+round-*/** -text
+community/** -text
+*.gz binary
+*.png binary
+*.pdf binary
+*.z binary

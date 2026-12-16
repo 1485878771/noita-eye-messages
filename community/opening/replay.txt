@@ -1,0 +1,11 @@
+header match [50, 80, 36, 76, 63, 34, 27, 77, 33]
+base P start identity consume header False body slots, largest count (82, 27)
+base P start identity consume header True body slots, largest count (82, 26)
+base P start P consume header False body slots, largest count (82, 26)
+base P start P consume header True body slots, largest count (82, 27)
+base inverse start identity consume header False body slots, largest count (82, 29)
+base inverse start identity consume header True body slots, largest count (82, 26)
+base inverse start P consume header False body slots, largest count (82, 27)
+base inverse start P consume header True body slots, largest count (82, 29)
+fixed reinsertion, consume header False min 82 distribution {82: 82, 83: 1}
+fixed reinsertion, consume header True min 82 distribution {82: 83}

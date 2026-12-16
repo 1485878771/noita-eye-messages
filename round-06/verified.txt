@@ -1,0 +1,5 @@
+n, start, types, multiplicities 2 0 843 [(1, 794), (2, 45), (3, 4)]
+n, start, types, multiplicities 2 49 555 [(1, 534), (2, 20), (3, 1)]
+n, start, types, multiplicities 3 0 900 [(1, 900)]
+window, maximum, pairs, first three (header at 0) 26 7 2 [('east-2', 34, 'west-1', 29), ('east-2', 35, 'west-1', 30)]
+All real statistics verified (53, 22, 0, 0, 6802, 7) 26

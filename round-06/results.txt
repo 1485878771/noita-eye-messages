@@ -1,0 +1,113 @@
+threshold, tied range, training errors 139 133 146 0
+test
+deck1 [40, 53, 72, 100, 146] below threshold 2999 tail [12, 18, 29, 43, 66] triples [0, 0, 1, 4, 7]
+deck2 [40, 48, 64, 83, 104] below threshold 3000 tail [11, 16, 26, 38, 51] triples [0, 0, 1, 3, 6]
+reset10 [206, 237, 271, 310, 354] below threshold 0 tail [82, 101, 126, 157, 184] triples [32, 50, 78, 123, 190]
+escape10 [209, 235, 268, 308, 362] below threshold 0 tail [81, 100, 125, 155, 186] triples [31, 50, 76, 122, 191]
+ordinal10 [54, 67, 85, 105, 162] below threshold 2998 tail [22, 28, 41, 56, 87] triples [0, 2, 7, 19, 92]
+reset20 [138, 160, 187, 219, 266] below threshold 1 tail [52, 66, 84, 107, 143] triples [14, 23, 41, 70, 149]
+escape20 [144, 159, 186, 217, 262] below threshold 0 tail [54, 65, 84, 107, 145] triples [14, 23, 40, 69, 150]
+ordinal20 [54, 64, 81, 99, 171] below threshold 2996 tail [21, 28, 40, 54, 104] triples [0, 1, 6, 16, 99]
+reset40 [81, 98, 120, 144, 175] below threshold 2803 tail [29, 39, 53, 71, 98] triples [3, 7, 17, 35, 81]
+escape40 [85, 98, 119, 143, 168] below threshold 2833 tail [31, 39, 53, 70, 96] triples [2, 7, 16, 35, 81]
+fresh10 [35, 45, 58, 72, 84] below threshold 3000 tail [8, 15, 23, 33, 41] triples [0, 0, 1, 3, 5]
+fresh20 [33, 45, 58, 72, 87] below threshold 3000 tail [7, 15, 23, 33, 41] triples [0, 0, 1, 3, 5]
+fresh40 [35, 44, 57, 72, 84] below threshold 3000 tail [10, 15, 23, 33, 43] triples [0, 0, 1, 3, 5]
+permuted10 [37, 45, 58, 73, 86] below threshold 3000 tail [9, 15, 23, 33, 40] triples [0, 0, 1, 3, 6]
+permuted20 [32, 44, 58, 72, 83] below threshold 3000 tail [11, 15, 23, 33, 44] triples [0, 0, 1, 3, 6]
+permuted40 [35, 44, 57, 71, 79] below threshold 3000 tail [9, 15, 23, 32, 40] triples [0, 0, 1, 3, 6]
+balanced accuracy vs reset 0.9998333333333334
+balanced accuracy vs escape 0.9999166666666667
+balanced accuracy vs ordinal 0.5004166666666666
+balanced accuracy vs fresh 0.4999166666666667
+en
+deck1 [37, 49, 65, 89, 121] below threshold 3000 tail [8, 16, 26, 38, 49] triples [0, 0, 1, 4, 8]
+deck2 [37, 46, 61, 77, 95] below threshold 3000 tail [10, 15, 24, 35, 45] triples [0, 0, 1, 3, 6]
+reset10 [233, 269, 303, 343, 372] below threshold 0 tail [101, 120, 143, 172, 196] triples [57, 86, 117, 159, 208]
+escape10 [230, 267, 301, 339, 363] below threshold 0 tail [95, 118, 142, 173, 193] triples [57, 85, 115, 158, 206]
+ordinal10 [61, 72, 92, 113, 173] below threshold 2993 tail [24, 32, 46, 63, 107] triples [1, 5, 14, 28, 117]
+reset20 [161, 181, 211, 244, 275] below threshold 0 tail [56, 74, 95, 119, 156] triples [27, 42, 64, 96, 150]
+escape20 [161, 179, 209, 242, 276] below threshold 0 tail [58, 73, 93, 118, 155] triples [25, 41, 63, 95, 149]
+ordinal20 [54, 68, 87, 107, 164] below threshold 2996 tail [15, 30, 44, 59, 108] triples [0, 3, 11, 24, 98]
+reset40 [95, 111, 135, 161, 195] below threshold 1853 tail [31, 43, 60, 79, 111] triples [4, 15, 30, 51, 109]
+escape40 [91, 111, 134, 161, 198] below threshold 1910 tail [29, 43, 59, 78, 115] triples [4, 15, 29, 51, 110]
+fresh10 [39, 45, 58, 72, 83] below threshold 3000 tail [9, 15, 23, 33, 42] triples [0, 0, 1, 3, 5]
+fresh20 [33, 45, 58, 72, 86] below threshold 3000 tail [10, 15, 23, 33, 41] triples [0, 0, 1, 3, 6]
+fresh40 [32, 44, 57, 72, 85] below threshold 3000 tail [8, 15, 23, 33, 42] triples [0, 0, 1, 3, 5]
+permuted10 [36, 45, 58, 72, 82] below threshold 3000 tail [10, 15, 23, 33, 42] triples [0, 0, 1, 3, 5]
+permuted20 [34, 45, 58, 72, 85] below threshold 3000 tail [8, 15, 23, 33, 39] triples [0, 0, 1, 3, 5]
+permuted40 [34, 44, 57, 71, 82] below threshold 3000 tail [9, 15, 23, 33, 41] triples [0, 0, 1, 3, 6]
+balanced accuracy vs reset 1.0
+balanced accuracy vs escape 1.0
+balanced accuracy vs ordinal 0.5009166666666667
+balanced accuracy vs fresh 0.5
+copy
+deck1 [39, 51, 70, 98, 148] below threshold 2998 tail [12, 18, 29, 45, 68] triples [0, 0, 1, 4, 8]
+deck2 [38, 47, 63, 82, 104] below threshold 3000 tail [9, 16, 26, 39, 57] triples [0, 0, 1, 3, 7]
+reset10 [257, 282, 323, 367, 412] below threshold 0 tail [137, 157, 192, 224, 265] triples [99, 133, 179, 227, 296]
+escape10 [260, 280, 321, 365, 409] below threshold 0 tail [135, 157, 191, 223, 269] triples [98, 132, 179, 226, 294]
+ordinal10 [62, 89, 138, 192, 225] below threshold 1509 tail [28, 45, 89, 135, 154] triples [2, 18, 72, 132, 182]
+reset20 [143, 181, 226, 271, 305] below threshold 0 tail [67, 89, 130, 173, 199] triples [31, 53, 103, 159, 186]
+escape20 [146, 181, 223, 270, 303] below threshold 0 tail [65, 89, 130, 172, 195] triples [32, 53, 103, 159, 185]
+ordinal20 [55, 80, 126, 176, 202] below threshold 1973 tail [22, 41, 84, 130, 151] triples [0, 9, 60, 116, 147]
+reset40 [94, 114, 151, 193, 215] below threshold 807 tail [39, 55, 84, 122, 143] triples [7, 24, 62, 109, 136]
+escape40 [96, 113, 150, 193, 220] below threshold 829 tail [39, 54, 84, 122, 142] triples [6, 24, 62, 109, 135]
+fresh10 [33, 44, 57, 72, 87] below threshold 3000 tail [10, 15, 23, 33, 40] triples [0, 0, 1, 3, 6]
+fresh20 [35, 44, 57, 71, 84] below threshold 3000 tail [10, 15, 23, 33, 41] triples [0, 0, 1, 3, 5]
+fresh40 [30, 42, 55, 69, 78] below threshold 3000 tail [7, 15, 23, 32, 43] triples [0, 0, 1, 3, 5]
+permuted10 [31, 45, 58, 72, 86] below threshold 3000 tail [10, 15, 23, 33, 41] triples [0, 0, 1, 3, 5]
+permuted20 [32, 43, 57, 71, 92] below threshold 3000 tail [10, 15, 23, 32, 42] triples [0, 0, 1, 3, 6]
+permuted40 [34, 42, 55, 69, 81] below threshold 3000 tail [10, 15, 23, 33, 39] triples [0, 0, 1, 3, 5]
+balanced accuracy vs reset 0.9998333333333334
+balanced accuracy vs escape 0.9998333333333334
+balanced accuracy vs ordinal 0.7096666666666667
+balanced accuracy vs fresh 0.49983333333333335
+real (53, 22, 0, 0, 6802)
+counts<=/>= test deck1 78/2942 394/2711 1070/3000 3000/3000 1213/1791
+counts<=/>= test deck2 286/2779 757/2414 1269/3000 3000/3000 2033/969
+counts<=/>= test reset10 0/3000 0/3000 0/3000 1/3000 0/3000
+counts<=/>= test escape10 0/3000 0/3000 0/3000 3000/3000 0/3000
+counts<=/>= test ordinal10 0/3000 3/3000 18/3000 3000/3000 1708/1298
+counts<=/>= test reset20 0/3000 0/3000 0/3000 1/3000 0/3000
+counts<=/>= test escape20 0/3000 0/3000 0/3000 3000/3000 0/3000
+counts<=/>= test ordinal20 0/3000 5/2997 22/3000 3000/3000 1729/1282
+counts<=/>= test reset40 0/3000 0/3000 0/3000 0/3000 19/2982
+counts<=/>= test escape40 0/3000 0/3000 0/3000 3000/3000 28/2972
+counts<=/>= test fresh10 784/2340 1297/1940 1444/3000 3000/3000 2904/97
+counts<=/>= test fresh20 788/2349 1301/1947 1441/3000 3000/3000 2844/159
+counts<=/>= test fresh40 861/2291 1273/1938 1438/3000 3000/3000 2716/286
+counts<=/>= test permuted10 762/2362 1300/1946 1406/3000 3000/3000 2882/122
+counts<=/>= test permuted20 798/2335 1317/1933 1438/3000 3000/3000 2846/154
+counts<=/>= test permuted40 869/2258 1311/1951 1483/3000 3000/3000 2690/312
+counts<=/>= en deck1 255/2790 774/2420 1143/3000 3000/3000 1212/1793
+counts<=/>= en deck2 483/2600 1098/2131 1305/3000 3000/3000 2002/1000
+counts<=/>= en reset10 0/3000 0/3000 0/3000 0/3000 0/3000
+counts<=/>= en escape10 0/3000 0/3000 0/3000 3000/3000 0/3000
+counts<=/>= en ordinal10 0/3000 0/3000 0/3000 3000/3000 1445/1563
+counts<=/>= en reset20 0/3000 0/3000 0/3000 0/3000 0/3000
+counts<=/>= en escape20 0/3000 0/3000 0/3000 3000/3000 0/3000
+counts<=/>= en ordinal20 0/3000 5/2997 1/3000 3000/3000 1453/1555
+counts<=/>= en reset40 0/3000 0/3000 0/3000 0/3000 7/2993
+counts<=/>= en escape40 0/3000 0/3000 0/3000 3000/3000 7/2993
+counts<=/>= en fresh10 746/2382 1300/1952 1494/3000 3000/3000 2887/115
+counts<=/>= en fresh20 809/2320 1296/1958 1461/3000 3000/3000 2829/173
+counts<=/>= en fresh40 885/2257 1297/1926 1443/3000 3000/3000 2649/354
+counts<=/>= en permuted10 728/2403 1279/1973 1420/3000 3000/3000 2908/93
+counts<=/>= en permuted20 764/2366 1283/1973 1391/3000 3000/3000 2828/177
+counts<=/>= en permuted40 892/2264 1288/1958 1409/3000 3000/3000 2646/358
+counts<=/>= copy deck1 161/2872 405/2685 1042/3000 3000/3000 1120/1883
+counts<=/>= copy deck2 400/2679 746/2445 1276/3000 3000/3000 1930/1076
+counts<=/>= copy reset10 0/3000 0/3000 0/3000 1/3000 0/3000
+counts<=/>= copy escape10 0/3000 0/3000 0/3000 3000/3000 0/3000
+counts<=/>= copy ordinal10 0/3000 0/3000 0/3000 3000/3000 983/2031
+counts<=/>= copy reset20 0/3000 0/3000 0/3000 1/3000 0/3000
+counts<=/>= copy escape20 0/3000 0/3000 0/3000 3000/3000 0/3000
+counts<=/>= copy ordinal20 0/3000 2/3000 1/3000 3000/3000 1145/1861
+counts<=/>= copy reset40 0/3000 0/3000 0/3000 0/3000 12/2988
+counts<=/>= copy escape40 0/3000 0/3000 0/3000 3000/3000 21/2979
+counts<=/>= copy fresh10 828/2307 1306/1942 1426/3000 3000/3000 2868/134
+counts<=/>= copy fresh20 940/2208 1293/1946 1461/3000 3000/3000 2811/190
+counts<=/>= copy fresh40 1218/1934 1325/1940 1487/3000 3000/3000 2596/410
+counts<=/>= copy permuted10 803/2326 1313/1922 1458/3000 3000/3000 2869/132
+counts<=/>= copy permuted20 990/2155 1341/1938 1463/3000 3000/3000 2801/200
+counts<=/>= copy permuted40 1245/1922 1328/1938 1454/3000 3000/3000 2584/420

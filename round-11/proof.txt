@@ -1,0 +1,22 @@
+east-1 west-1 rank 8 required edits >= 3
+east-4 east-5 rank 11 required edits >= 4
+B later pairs [(4, 44), (17, 12), (19, 52), (54, 75), (58, 79), (79, 47), (80, 27)] distinct labels 13
+simultaneous minima 182 steps 29 slots
+independent two-edge test 8 3160 survivors 0
+independent two-edge test 9 3160 survivors 0
+0 4444 verified
+1 5444 verified
+2 4544 verified
+3 5544 verified
+4 4454 verified
+5 5454 verified
+6 4554 verified
+7 5554 verified
+8 4445 excluded
+9 5445 excluded
+10 4545 verified
+11 5545 verified
+12 4455 excluded
+13 5455 excluded
+14 4555 verified
+15 5555 verified

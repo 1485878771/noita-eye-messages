@@ -3,3 +3,12 @@ __pycache__/
 *.o
 .DS_Store
 /build/
+/round-15/audit.csv
+/round-15/inverse
+/round-16/keys
+/round-16/crib
+/round-14/extra
+/round-14/portal
+/round-14/extra.txt
+/round-14/portal.txt
+/round-13/run

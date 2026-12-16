@@ -1,0 +1,18 @@
+Independent mod-83 elimination agrees for all 56 length/period groups
+24-letter candidates: 1582 28-letter survivors: 0
+keys {'tests': 2317360, 'first5_le32': 26, 'all9_le32': 0}
+crib {'total': 12202160, 'first36': 0, 'complete': 0}
+G9 full exact test layouts 24240
+length 16 [6992, 6981, 6694, 3370]
+length 20 [6704, 3370, 3222, 1582]
+length 24 [6416, 1582, 1511, 0]
+length 28 [6128, 0, 0, 0]
+39 bound witnesses checked
+edge cases with 26 observed letters 1 []
+edge cases with 26 observed letters 2 []
+edge cases with 26 observed letters 3 []
+edge cases with 26 observed letters 4 []
+edge cases with 26 observed letters 5 []
+edge cases with 26 observed letters 6 []
+edge cases with 26 observed letters 7 []
+edge cases with 26 observed letters 8 []

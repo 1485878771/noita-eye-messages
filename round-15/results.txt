@@ -1,0 +1,47 @@
+train/test 80000 20000 duplicate rows 12
+overlapping 656
+full flask 0 N 100000 unique seeds 20274 unique pair 20274 up to 3/5/10 61049 83938 98665 mean 3.43239 p50 p95 max [ 3.  8. 24.]
+full flask 1 N 100000 unique seeds 76120 unique pair 76120 up to 3/5/10 97600 99708 99998 mean 1.34764 p50 p95 max [ 1.  3. 13.]
+test flask 0 N 20000 unique seeds 4043 unique pair 4043 up to 3/5/10 12316 16879 19736 mean 3.4111 p50 p95 max [ 3.  8. 21.]
+test flask 1 N 20000 unique seeds 15192 unique pair 15192 up to 3/5/10 19535 19935 19999 mean 1.3478 p50 p95 max [ 1.  3. 13.]
+distinct flask 0 N 99344 unique seeds 20130 unique pair 20130 up to 3/5/10 60638 83384 98019 mean 3.432789096472862 p50 p95 max [ 3.  8. 24.]
+distinct flask 1 N 99344 unique seeds 75613 unique pair 75613 up to 3/5/10 96956 99056 99342 mean 1.3478015783540023 p50 p95 max [ 1.  3. 13.]
+independent synthetic tag matched 9015
+acid 4796 4281 0.89262
+blood 4988 4442 0.89054
+gold 1 1 1.0
+gunpowder_unstable 454 450 0.99119
+magic_liquid_berserk 4773 4254 0.89126
+magic_liquid_charm 4910 4383 0.89267
+magic_liquid_movement_faster 4745 4237 0.89294
+magic_liquid_polymorph 4857 4326 0.89067
+magic_liquid_random_polymorph 4879 4372 0.89609
+mud 6525 5646 0.86529
+slime 498 496 0.99598
+snow 6678 5720 0.85654
+swamp 6434 5597 0.86991
+water 32359 16618 0.51355
+water_salt 6502 5583 0.85866
+water_swamp 6601 5714 0.86563
+min LC hits [8852 2035   96 9017] mean 1.4639
+min AP hits [8910 1971  103 9016] mean 1.46125
+min both 9015
+min+flask LC hits [ 2184   517    24 17275] mean 2.6195
+min+flask AP hits [ 2225   483    18 17274] mean 2.61705
+min+flask both 17274
+frequency LC hits [15791  4007   202     0] mean 0.22055
+frequency AP hits [15600  4186   214     0] mean 0.2307
+frequency both 0
+nearest LC hits [16176  3659   163     2] mean 0.19955
+nearest AP hits [16233  3586   180     1] mean 0.19745
+nearest both 0
+200NN LC hits [15618  4162   217     3] mean 0.23025
+200NN AP hits [15717  4077   203     3] mean 0.2246
+200NN both 0
+additive10 LC hits [15678  4113   208     1] mean 0.2266
+additive10 AP hits [15725  4061   213     1] mean 0.2245
+additive10 both 0
+additive5 LC hits [15658  4149   189     4] mean 0.22695
+additive5 AP hits [15705  4104   189     2] mean 0.2244
+additive5 both 0
+max abs corr, 960 tests 0.028237786 permutation p 0.057

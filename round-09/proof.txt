@@ -1,0 +1,18 @@
+first7 nonempty masks 247 passed initial screens 186 total 4197138 cap 60000 unit 100000
+token10 nonempty masks 2036 passed initial screens 399 total 5536668 cap 70000 unit 100001
+token12 nonempty masks 8178 passed initial screens 1203 total 5527850 cap 70602 unit 100000
+moving top, <=3 touched cycles <=7, untouched slots >= 30
+moving top, touched positions 22 untouched 29 short gaps 0 external pair 1, total >= 30
+moving top, touched positions 23 untouched 29 short gaps 0 external pair 1, total >= 30
+moving top, touched positions 24 untouched 28 short gaps 1 external pair 1, total >= 30
+moving top, touched positions 25 untouched 27 short gaps 2 external pair 1, total >= 30
+moving top, touched positions 26 untouched 27 short gaps 3 external pair 1, total >= 31
+moving top, touched positions 27 untouched 26 short gaps 4 external pair 1, total >= 31
+moving top, touched positions 28 untouched 26 short gaps 5 external pair 1, total >= 32
+fixed top, <=3 touched cycles <=10, slots >= 35
+fixed top, 4 touched cycles <=10, slots >= 30
+fixed top, <=3 touched cycles <=12, slots >= 30
+tree outdegrees {1: 905, 2: 2, 3: 3} edges 918
+log2 union bounds, two types, unrestricted -831.909 -544.079
+first uniform prefix length with upper bound < 2^-32 two 55
+first uniform prefix length with upper bound < 2^-32 any 77

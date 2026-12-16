@@ -1,0 +1,3 @@
+PASS 20245 pairs x 1005 decks
+E4 E5 [(22, 'different_new'), (29, 'contained_repeat')]
+E1 W1 [(26, 'contained_repeat')]

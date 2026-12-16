@@ -1,0 +1,30 @@
+import numpy as np, csv
+a=np.loadtxt('controls.csv',delimiter=',',skiprows=1,dtype=int).reshape(-1,4,60,7)
+b=(len(a)-1)//2
+assert b==999 and np.array_equal(a[:,0,0,0],np.arange(2*b+1))
+u=np.loadtxt('free.csv',delimiter=',',skiprows=1).reshape(-1,4,7,5)
+assert np.array_equal(u[:,0,0,0],np.arange(2*b+1))
+data=list(csv.DictReader(open('runs.csv')))
+assert len(data)==10800 and sum(int(x['lap']) for x in data if x['profile']=='0')==a[0,:,:,3].sum()
+def report(k,x,sgn=1):
+ print(k,round(float(x[0]),6))
+ for c in (x[1:b+1],x[b+1:]):
+  print(' mean %.6f [%.5f, %.5f] p %.4f'%(c.mean(),*np.quantile(c,[.025,.975]),(1+(sgn*c>=sgn*x[0]).sum())/(b+1)))
+report('all',a[:,:,:,3].sum((1,2)))
+report('row',a[:,0,:,3].sum(1))
+report('max of 240',a[:,:,:,3].max((1,2)))
+report('any score',a[:,:,:,4].sum((1,2)))
+for j in (0,1,2,3):report('mode '+str(j),a[:,j,:,3].sum(1))
+print('profiles',[sum(int(x['lap']) for x in data if x['profile']==str(i)) for i in range(5)])
+report('closed',u[:,:,:,3].mean((1,2)),-1)
+report('anisotropy',u[:,:,:,4].mean((1,2)))
+print('fastest hold',np.argwhere(a[0,:,:,3].sum(0)>0)[0]+1)
+print('max',np.argwhere(a[0,:,:,3]==a[0,:,:,3].max())+[0,1])
+p=np.array(open("paths.txt").read().split()[3:],float).reshape(-1,2)
+print('E3 29 frames',len(p)-1)
+for x,y in [(267,326),(235,168),(65,238)]:
+ z=(np.abs(p-[x,y])<=[5,20]).all(1)
+ print(x,y,np.where(np.diff(z.astype(int))==1)[0]+1)
+print('E3 29', [r['lap'] for r in data if r['id']=='E3' and r['frames']=='29' and r['mode']=='0'])
+stable=np.array([int(r['lap']) for r in data]).reshape(4,60,9,5)
+print('all five',stable.all(axis=-1).sum())

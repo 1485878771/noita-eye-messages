@@ -1,0 +1,27 @@
+east-1 west-1 required rank 8 plus first pivot >= 9
+east-4 east-5 required rank 11 plus first pivot >= 12
+B pivot and time triples 17010 survivors 0
+minimum tested slots 29 full slots 81
+east-1 west-1 edits [25, 28, 34]
+east-1 first outside frozen slot set 50
+west-1 first outside frozen slot set 53
+east-4 east-5 edits [21, 22, 28, 32]
+east-4 first outside frozen slot set 43
+east-5 first outside frozen slot set 43
+firstfour tested slots 29 full slots 81
+east-1 west-1 edits [25, 26, 27, 28]
+east-1 first outside frozen slot set 51
+west-1 first outside frozen slot set 54
+east-4 east-5 edits [21, 22, 23, 24]
+east-4 first outside frozen slot set 43
+east-5 first outside frozen slot set 44
+directions tested slots 29 full slots 81
+('EAST TO WEST', 'WEST TO EAST') {'E': 20, 'A': 37, 'S': 27, 'T': 30, ' ': 15, 'O': 17, 'W': 68}
+east-1 west-1 edits [25, 26, 33, 34]
+east-1 first outside frozen slot set 51
+west-1 first outside frozen slot set 53
+alchemy tested slots 29 full slots 81
+('GOLD OR LIFE', 'LIFE OR GOLD') {'G': 24, 'O': 37, 'L': 68, 'D': 6, ' ': 28, 'R': 11, 'I': 20, 'F': 21, 'E': 1}
+east-1 west-1 edits [25, 26, 27, 28, 33, 34, 35, 36]
+east-1 first outside frozen slot set 50
+west-1 first outside frozen slot set 52

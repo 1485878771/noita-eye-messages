@@ -1,0 +1,9 @@
+test 0 edges 1018 a b 66 67
+observed, random median, 95%, p -442.97937 -444.14255 -378.27372 0.484
+observed, random median, 95%, p -314.89517 -301.51764 -276.62074 0.922
+test 1 edges 820 a b 62 44
+observed, random median, 95%, p -357.51488 -357.10134 -301.84549 0.504
+observed, random median, 95%, p -222.67858 -235.5307 -218.20758 0.12
+test 2 edges 990 a b 7 19
+observed, random median, 95%, p -394.34933 -430.06368 -368.64679 0.154
+observed, random median, 95%, p 344.73588 -298.24755 -279.71536 0.002

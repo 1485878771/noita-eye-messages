@@ -1,0 +1,1 @@
+{'cross': 9223, 'aligned': 83, 'within': 11022} total 20245

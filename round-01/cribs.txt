@@ -1,0 +1,15 @@
+E4 Mead start 1 length 118 forbidden 79 compact (73, 77, 79) band >= 22 witness start 32 holes [54, 57, 63, 66, 69, 70, 72, 74, 76, 78, 79, 80, 81, 83, 84, 87, 89, 99, 105, 111, 113]
+ unbroken prefix length 34
+ all possible body placements: 28 survived: 0
+E1 Waite start 32 length 67 forbidden 20 compact (72, 76, 82) band >= 9 witness start 34 holes [51, 68, 72, 82, 84, 86, 87, 96]
+ unbroken prefix length 19
+ all possible body placements: 433 survived: 0
+E1 Waite_omit_final_stop start 33 length 66 forbidden 35 compact (44, 48, 52) band >= 16 witness start 44 holes [52, 68, 69, 70, 71, 77, 80, 82, 83, 85, 86, 87, 88, 91, 96]
+ unbroken prefix length 19
+ all possible body placements: 442 survived: 0
+E2 Waite_spaces start 37 length 81 forbidden 27 compact (45, 52, 56) band >= 13 witness start 45 holes [56, 58, 65, 70, 74, 79, 84, 93, 101, 107, 114, 116]
+ unbroken prefix length 19
+ all possible body placements: 307 survived: 0
+E2 Waite_spaces_upper start 37 length 81 forbidden 27 compact (45, 52, 56) band >= 13 witness start 45 holes [56, 58, 65, 70, 74, 79, 84, 93, 101, 107, 114, 116]
+ unbroken prefix length 19
+ all possible body placements: 307 survived: 0

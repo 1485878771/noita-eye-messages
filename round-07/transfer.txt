@@ -1,0 +1,27 @@
+D = mismatch. First D given, excluded from scores. Training winner marked *. Lower Brier is better.
+train A DDDDSSSSDDDDSSSSSSSSSS target B DDDDSSSDSSSDDDSDDSSSDS
+training rate                 DSSSSSSSSSSSSSSSSSSSSS Brier 0.2698 correct 11 early Brier 0.3016 early correct 3 late Brier 0.2540 late correct 8
+direct transfer               DDDDSSSSDDDDSSSSSSSSSS Brier 0.4286 correct 12 early Brier 0.1429 early correct 6 late Brier 0.5714 late correct 6
+held-out Finnish
+*('shared40', 0) 0.0001       DDDDSSSSDDDDSSSSSSSSSS Brier 0.4262 correct 12 early Brier 0.1429 early correct 6 late Brier 0.5679 late correct 6
+ ('deck1', 0) 0.0386          DDDDSSSSDDDDSSSSSSSSSS Brier 0.3255 correct 12 early Brier 0.1128 early correct 6 late Brier 0.4318 late correct 6
+ ('relabeled40', 0) 0.0702    DDDDSSSSDDDDSSSSSSSSSS Brier 0.4182 correct 12 early Brier 0.1429 early correct 6 late Brier 0.5559 late correct 6
+ ('fresh40', 0) 0.0703        DDDDSSSSDDDDSSSSSSSSSS Brier 0.4180 correct 12 early Brier 0.1429 early correct 6 late Brier 0.5555 late correct 6
+English
+*('shared40', 0) 0.0001       DDDDSSSSDDDDSSSSSSSSSS Brier 0.4263 correct 12 early Brier 0.1429 early correct 6 late Brier 0.5680 late correct 6
+ ('deck1', 0) 0.0386          DDDDSSSSDDDDSSSSSSSSSS Brier 0.3235 correct 12 early Brier 0.1119 early correct 6 late Brier 0.4292 late correct 6
+ ('relabeled40', 0) 0.0702    DDDDSSSSDDDDSSSSSSSSSS Brier 0.4169 correct 12 early Brier 0.1430 early correct 6 late Brier 0.5538 late correct 6
+ ('fresh40', 0) 0.0703        DDDDSSSSDDDDSSSSSSSSSS Brier 0.4166 correct 12 early Brier 0.1430 early correct 6 late Brier 0.5534 late correct 6
+train B DDDDSSSDSSSDDDSDDSSSDS target A DDDDSSSSDDDDSSSSSSSSSS
+training rate                 DSSSSSSSSSSSSSSSSSSSSS Brier 0.2426 correct 14 early Brier 0.2472 early correct 4 late Brier 0.2404 late correct 10
+direct transfer               DDDDSSSDSSSDDDSDDSSSDS Brier 0.4286 correct 12 early Brier 0.1429 early correct 6 late Brier 0.5714 late correct 6
+held-out Finnish
+*('shared40', 0) 0.0030       DDDDSSSDSSSDDDSDDSSSDD Brier 0.4734 correct 11 early Brier 0.1429 early correct 6 late Brier 0.6386 late correct 5
+ ('fresh40', 0) 0.0069        DDDDSSSDSSSDDDSDDSDDDD Brier 0.5041 correct 9 early Brier 0.1429 early correct 6 late Brier 0.6846 late correct 3
+ ('relabeled40', 0) 0.0071    DDDDSSSDSSSDDDSDDSDDDD Brier 0.5047 correct 9 early Brier 0.1429 early correct 6 late Brier 0.6856 late correct 3
+ ('deck1', 0) 0.0308          DDDDSSSDSSSDDDSDDSSSDS Brier 0.4084 correct 12 early Brier 0.1504 early correct 6 late Brier 0.5375 late correct 6
+English
+*('shared40', 0) 0.0030       DDDDSSSDSSSDDDSDDDDDDD Brier 0.4999 correct 8 early Brier 0.1430 early correct 6 late Brier 0.6784 late correct 2
+ ('fresh40', 0) 0.0069        DDDDSSSDSSSDDDSDDDDDDD Brier 0.5406 correct 8 early Brier 0.1430 early correct 6 late Brier 0.7394 late correct 2
+ ('relabeled40', 0) 0.0071    DDDDSSSDSSSDDDSDDDDDDD Brier 0.5406 correct 8 early Brier 0.1429 early correct 6 late Brier 0.7395 late correct 2
+ ('deck1', 0) 0.0308          DDDDSSSDSSSDDDSDDSSSDS Brier 0.4081 correct 12 early Brier 0.1506 early correct 6 late Brier 0.5369 late correct 6

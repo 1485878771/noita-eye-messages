@@ -1,0 +1,10 @@
+east-1 2 13 30 41 66 66 81 47
+west-1 2 13 30 41 66 66 81 47
+east-2 2 13 30 41 66 66 48 56
+messages 9 tail (31, 2087) affine (48, 90, 74)
+3 slots (75, 79) 6 slots (56, 67)
+messages 7 tail (21, 1325) affine (41, 63, 43)
+3 slots (71, 78) 6 slots (53, 62)
+feasible subsets by size {0: 1, 1: 76, 2: 2850, 3: 70300, 4: 1140542, 5: 1670829, 6: 152605, 7: 2528, 8: 13}
+weight total / max 287 26 minimum tables >= 12
+PASS

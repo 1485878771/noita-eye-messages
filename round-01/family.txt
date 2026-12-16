@@ -1,0 +1,2 @@
+oriented constraints 2837 k=1 20 minimum 20 minimizers [1]
+100000 384 31928 single and family p: 0.0038499615003849963 0.3192868071319287

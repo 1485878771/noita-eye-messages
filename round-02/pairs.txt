@@ -1,0 +1,7 @@
+E4 E5 budget 5 nodes 38877 relaxed patterns 4
+5 misses 21 23 28 36 37
+5 misses 21 24 28 36 37
+5 misses 21 23 28 36 40
+5 misses 21 24 28 36 40
+E1 W1 budget 2 nodes 2457 relaxed patterns 1
+2 misses 25 33

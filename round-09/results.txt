@@ -1,0 +1,10 @@
+full-shared scope 1027 slots 59 operations {(72, 76): 1027} full 59
+full-dual scope 1027 slots 59 operations {(72, 76): 1015, (55, 72): 12} full 59
+different commands under alternate rule 10
+prefix-shared scope 414 slots 29 operations {(1, 44): 414} full 82
+slot 30 required at 47
+first outside {'east-1': 48, 'east-2': 47, 'east-3': 48, 'east-4': 47, 'east-5': 47, 'west-1': 48, 'west-2': 47, 'west-3': 48, 'west-4': 47}
+prefix-dual scope 414 slots 29 operations {(1, 44): 401, (23, 44): 13} full 82
+slot 30 required at 47
+first outside {'east-1': 48, 'east-2': 47, 'east-3': 48, 'east-4': 47, 'east-5': 47, 'west-1': 48, 'west-2': 47, 'west-3': 48, 'west-4': 47}
+different commands under alternate rule 4

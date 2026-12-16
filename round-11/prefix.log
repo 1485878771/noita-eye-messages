@@ -1,0 +1,5 @@
+scope 48 432 slots 29 moves {(32, 44): 417, (25, 26): 15}
+alt used [('east-1', 23), ('east-2', 23), ('east-3', 24), ('east-3', 33), ('east-5', 43), ('west-1', 23), ('west-2', 13), ('west-2', 21), ('west-2', 28), ('west-2', 29), ('west-2', 31), ('west-2', 37), ('west-2', 40), ('west-3', 13), ('west-4', 34)]
+without alt 35 slots; 13 changed cells
+first out of set {'east-1': 49, 'east-2': 50, 'east-3': 49, 'east-4': 50, 'east-5': 50, 'west-1': 49, 'west-2': 49, 'west-3': 51, 'west-4': 50}
+different positions for full replay 82

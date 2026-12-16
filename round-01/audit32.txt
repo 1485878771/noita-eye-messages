@@ -1,0 +1,1 @@
+q=32 mirror-expanded span=239649 impossible=42800 nodes=549889

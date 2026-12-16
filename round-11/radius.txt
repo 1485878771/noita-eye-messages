@@ -1,0 +1,3 @@
+prefix 49 original 0
+one replacement 1537 hits 0 unknown 0
+49 two replacements 559468 supersetCuts 554514 successes 0 unresolved 0 nodes 166126

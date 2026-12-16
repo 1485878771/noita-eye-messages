@@ -1,0 +1,6 @@
+E1-W1 d 46 diffs one-based [[26, 34], [22, 23, 24, 25, 28, 29, 30, 33, 34, 35, 36, 37, 38, 41, 42, 44, 45]] slots excluding raw1 82
+joint d 29 diffs one-based [[26, 32, 34], [22, 24, 29, 37, 41]] slots excluding raw1 82
+E4-E5-24-38 d 79 diffs one-based [[26, 27, 28, 29, 30, 34, 35, 36, 37, 42, 47, 50], [22, 24, 29, 37, 38]] slots excluding raw1 82
+E4-E5-24-41 d 71 diffs one-based [[26, 27, 28, 29, 31, 33, 34, 35, 36, 37, 38, 40, 41, 42, 43, 44, 47, 50], [22, 24, 29, 37, 41]] slots excluding raw1 82
+E4-E5-25-38 d 45 diffs one-based [[26, 27, 28, 29, 30, 31, 32, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 47, 50], [22, 25, 29, 37, 38]] slots excluding raw1 82
+Verified 100 shuffled decks on all nine rows

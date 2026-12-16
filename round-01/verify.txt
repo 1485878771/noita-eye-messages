@@ -1,0 +1,4 @@
+Direct E1/W1 contradiction and E4/E5 control verified
+All 454 token constraints regenerated from previous indices
+Edge counts and attaining witnesses verified for two orders 29126360
+1000 equal-plaintext arbitrary-start controls passed
